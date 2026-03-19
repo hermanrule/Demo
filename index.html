@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#C9A96E" />
+
+  <!-- Primary SEO -->
+  <title>Lumière Studio Oslo — Neglsalong & Skjønnhetsbehandlinger</title>
+  <meta name="description" content="Lumière Studio i Oslo tilbyr eksklusive neglsalongtjenester, ansiktsbehandlinger og skjønnhetsritualer. Book din behandling i dag og opplev luksus i hvert besøk." />
+  <link rel="canonical" href="https://lumierestudio.no/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://lumierestudio.no/" />
+  <meta property="og:title" content="Lumière Studio Oslo — Neglsalong & Skjønnhetsbehandlinger" />
+  <meta property="og:description" content="Lumière Studio i Oslo tilbyr eksklusive neglsalongtjenester, ansiktsbehandlinger og skjønnhetsritualer. Book din behandling i dag og opplev luksus i hvert besøk." />
+  <meta property="og:image" content="https://lumierestudio.no/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="nb_NO" />
+  <meta property="og:site_name" content="Lumière Studio Oslo" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@lumierestudiooslo" />
+  <meta name="twitter:title" content="Lumière Studio Oslo — Neglsalong & Skjønnhetsbehandlinger" />
+  <meta name="twitter:description" content="Lumière Studio i Oslo tilbyr eksklusive neglsalongtjenester, ansiktsbehandlinger og skjønnhetsritualer. Book din behandling i dag og opplev luksus i hvert besøk." />
+  <meta name="twitter:image" content="https://lumierestudio.no/assets/og-image.jpg" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Lumière Studio Oslo",
+    "image": "https://lumierestudio.no/assets/og-image.jpg",
+    "url": "https://lumierestudio.no/",
+    "telephone": "+47-000-00-000",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Bogstadveien 1",
+      "addressLocality": "Oslo",
+      "postalCode": "0355",
+      "addressCountry": "NO"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 59.9247,
+      "longitude": 10.7231
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+        "opens": "10:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Sunday"],
+        "opens": "11:00",
+        "closes": "17:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/lumierestudiooslo",
+      "https://www.facebook.com/lumierestudiooslo"
+    ]
+  }
+  </script>
+
+  <!-- Favicon: Inline SVG gold diamond -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='16,2 30,12 16,30 2,12' fill='%23C4A882'/%3E%3Cpolygon points='16,6 26,13 16,26 6,13' fill='%23E8D9C5'/%3E%3C/svg%3E" />
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Google Fonts: Bodoni Moda · Syne · DM Serif Text -->
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Syne:wght@400;600;700;800&family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER & NAVIGATION
+  ============================================================ -->
+  <header id="site-header">
+
+    <!-- Announcement bar -->
+    <div class="announcement-bar">
+      <p>Bestill time enkelt online &middot; Ring oss: <a href="tel:+4700000000">+47 XXX XX XXX</a></p>
+    </div>
+
+    <!-- Primary navigation -->
+    <nav id="main-nav" role="navigation" aria-label="Primærnavigasjon">
+      <div class="nav-inner container">
+
+        <!-- Logo -->
+        <a href="#hero" class="nav-logo" aria-label="Lumière Studio Oslo — til toppen">
+          <span class="nav-logo__name">Lumière</span>
+          <span class="nav-logo__sub">Studio Oslo</span>
+        </a>
+
+        <!-- Desktop links -->
+        <ul class="nav-links" role="list">
+          <li><a href="#tjenester" class="nav-link" data-section="tjenester">Tjenester</a></li>
+          <li><a href="#galleri"   class="nav-link" data-section="galleri">Galleri</a></li>
+          <li><a href="#priser"    class="nav-link" data-section="priser">Priser</a></li>
+          <li><a href="#om-oss"    class="nav-link" data-section="om-oss">Om Oss</a></li>
+          <li><a href="#kontakt"   class="nav-link" data-section="kontakt">Kontakt</a></li>
+        </ul>
+
+        <!-- Book button + mobile hamburger -->
+        <div class="nav-actions">
+          <a href="#booking-cta" class="btn-book">Book din time</a>
+          <button class="hamburger" aria-label="Åpne meny" aria-expanded="false" aria-controls="mobile-overlay">
+            <span class="hamburger__line"></span>
+            <span class="hamburger__line"></span>
+            <span class="hamburger__line"></span>
+          </button>
+        </div>
+
+      </div>
+    </nav>
+
+  </header>
+
+  <!-- Mobile menu overlay -->
+  <div id="mobile-overlay" class="mobile-overlay" role="dialog" aria-modal="true" aria-label="Mobilmeny" aria-hidden="true">
+    <button class="mobile-overlay__close" aria-label="Lukk meny">
+      <span></span><span></span>
+    </button>
+    <nav class="mobile-overlay__nav">
+      <ul role="list">
+        <li><a href="#tjenester" class="mobile-nav-link">Tjenester</a></li>
+        <li><a href="#galleri"   class="mobile-nav-link">Galleri</a></li>
+        <li><a href="#priser"    class="mobile-nav-link">Priser</a></li>
+        <li><a href="#om-oss"    class="mobile-nav-link">Om Oss</a></li>
+        <li><a href="#kontakt"   class="mobile-nav-link">Kontakt</a></li>
+      </ul>
+      <a href="#booking-cta" class="btn-book btn-book--large mobile-book">Book din time</a>
+    </nav>
+  </div>
+
+  <!-- ============================================================
+       MAIN CONTENT
+  ============================================================ -->
+  <main>
+
+    <!-- SECTION: Hero — editorial opening, photography-forward -->
+    <section id="hero">
+
+      <div class="hero-inner">
+
+        <!-- Left: editorial content column -->
+        <div class="hero-content">
+          <span class="label fade-up" data-delay="1">Oslo &middot; Neglsalong &amp; Skjønnhet</span>
+          <span class="gold-line fade-up" data-delay="2"></span>
+
+          <h1 class="hero-headline fade-up" data-delay="2">
+            Din skjønnhet.<br>
+            <em>Vår kunst.</em>
+          </h1>
+
+          <p class="hero-sub fade-up" data-delay="3">
+            Eksklusive behandlinger i hjertet av Oslo.<br>
+            Skreddersydd for deg.
+          </p>
+
+          <div class="hero-ctas fade-up" data-delay="4">
+            <a href="#booking-cta" class="btn-primary">Book din time</a>
+            <a href="#tjenester"   class="btn-text">Se våre tjenester <span aria-hidden="true">→</span></a>
+          </div>
+
+          <p class="hero-social-proof fade-up" data-delay="5">
+            <span aria-hidden="true">★★★★★</span>
+            <span class="sr-only">5 av 5 stjerner.</span>
+            Mer enn 500 fornøyde kunder
+          </p>
+        </div>
+
+        <!-- Right: salon photography -->
+        <div class="hero-visual">
+          <img
+            class="hero-image"
+            src="https://images.pexels.com/photos/3997385/pexels-photo-3997385.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            alt="Neglekunstner i arbeid hos Lumière Studio"
+            style="width:100%;height:100%;object-fit:cover;display:block;object-position:center 30%;">
+        </div>
+
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="scroll-indicator__line"></div>
+        <span class="scroll-indicator__text">scroll</span>
+      </div>
+
+      <!-- SVG noise texture for depth -->
+      <svg class="hero-noise" aria-hidden="true" focusable="false">
+        <filter id="noise">
+          <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+          <feColorMatrix type="saturate" values="0"/>
+          <feBlend in="SourceGraphic" mode="overlay" result="blend"/>
+          <feComposite in="blend" in2="SourceGraphic" operator="in"/>
+        </filter>
+        <rect width="100%" height="100%" filter="url(#noise)" opacity="0.025"/>
+      </svg>
+
+    </section>
+
+    <!-- Marquee ticker belt -->
+    <div class="marquee-belt" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Gele negler</span><span class="marquee-sep">·</span>
+        <span>Akrylnegler</span><span class="marquee-sep">·</span>
+        <span>Nail Art</span><span class="marquee-sep">·</span>
+        <span>Ansiktsbehandling</span><span class="marquee-sep">·</span>
+        <span>Vippeløft</span><span class="marquee-sep">·</span>
+        <span>Manikyr</span><span class="marquee-sep">·</span>
+        <span>Pedikyr</span><span class="marquee-sep">·</span>
+        <span>Brow Lamination</span><span class="marquee-sep">·</span>
+        <span>Gele negler</span><span class="marquee-sep">·</span>
+        <span>Akrylnegler</span><span class="marquee-sep">·</span>
+        <span>Nail Art</span><span class="marquee-sep">·</span>
+        <span>Ansiktsbehandling</span><span class="marquee-sep">·</span>
+        <span>Vippeløft</span><span class="marquee-sep">·</span>
+        <span>Manikyr</span><span class="marquee-sep">·</span>
+        <span>Pedikyr</span><span class="marquee-sep">·</span>
+        <span>Brow Lamination</span><span class="marquee-sep">·</span>
+      </div>
+    </div>
+
+    <!-- SECTION: Tjenester — services overview, image-first cards -->
+    <section id="tjenester" class="section-pad">
+      <div class="container">
+
+        <!-- Section header -->
+        <header class="section-header text-center fade-up">
+          <span class="label">Behandlinger</span>
+          <span class="gold-line" style="margin: 16px auto;"></span>
+          <h2>Våre tjenester</h2>
+          <p class="section-sub">Håndplukket utvalg av skjønnhetsbehandlinger — utført av sertifiserte terapeuter.</p>
+        </header>
+
+        <!-- 6-card grid -->
+        <ul class="services-grid" role="list">
+
+          <!-- 1. Gele negler -->
+          <li class="service-card fade-up" data-delay="1">
+            <div class="service-card__image" style="background-image:url('https://images.unsplash.com/photo-1607779097040-26e80aa78e66?w=600&q=80&auto=format&fit=crop');background-size:cover;background-position:center;"></div>
+            <div class="service-card__body">
+              <span class="service-card__num">01</span>
+              <span class="service-card__cat">Negler</span>
+              <h3>Gele negler</h3>
+              <div class="service-card__foot">
+                <span class="service-card__price">Fra kr 449</span>
+                <a href="#booking-cta" class="service-card__book">Book →</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 2. Akryl negler -->
+          <li class="service-card fade-up" data-delay="2">
+            <div class="service-card__image" style="background-image:url('https://images.pexels.com/photos/3997391/pexels-photo-3997391.jpeg?auto=compress&cs=tinysrgb&w=600');background-size:cover;background-position:center;"></div>
+            <div class="service-card__body">
+              <span class="service-card__num">02</span>
+              <span class="service-card__cat">Negler</span>
+              <h3>Akryl negler</h3>
+              <div class="service-card__foot">
+                <span class="service-card__price">Fra kr 499</span>
+                <a href="#booking-cta" class="service-card__book">Book →</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 3. Nail art & design -->
+          <li class="service-card fade-up" data-delay="3">
+            <div class="service-card__image" style="background-image:url('https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80&auto=format&fit=crop');background-size:cover;background-position:center top;"></div>
+            <div class="service-card__body">
+              <span class="service-card__num">03</span>
+              <span class="service-card__cat">Design</span>
+              <h3>Nail art &amp; design</h3>
+              <div class="service-card__foot">
+                <span class="service-card__price">Fra kr 149 per negl</span>
+                <a href="#booking-cta" class="service-card__book">Book →</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 4. Manikyr & pedikyr -->
+          <li class="service-card fade-up" data-delay="4">
+            <div class="service-card__image" style="background-image:url('https://images.pexels.com/photos/3997386/pexels-photo-3997386.jpeg?auto=compress&cs=tinysrgb&w=600');background-size:cover;background-position:center top;"></div>
+            <div class="service-card__body">
+              <span class="service-card__num">04</span>
+              <span class="service-card__cat">Pleie</span>
+              <h3>Manikyr &amp; pedikyr</h3>
+              <div class="service-card__foot">
+                <span class="service-card__price">Fra kr 399</span>
+                <a href="#booking-cta" class="service-card__book">Book →</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 5. Vipper & bryn -->
+          <li class="service-card fade-up" data-delay="5">
+            <div class="service-card__image service-card__image--lash"></div>
+            <div class="service-card__body">
+              <span class="service-card__num">05</span>
+              <span class="service-card__cat">Vipper</span>
+              <h3>Vipper &amp; bryn</h3>
+              <div class="service-card__foot">
+                <span class="service-card__price">Fra kr 349</span>
+                <a href="#booking-cta" class="service-card__book">Book →</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 6. Ansiktsbehandling -->
+          <li class="service-card fade-up" data-delay="6">
+            <div class="service-card__image" style="background-image:url('https://images.pexels.com/photos/3764013/pexels-photo-3764013.jpeg?auto=compress&cs=tinysrgb&w=600');background-size:cover;background-position:center top;"></div>
+            <div class="service-card__body">
+              <span class="service-card__num">06</span>
+              <span class="service-card__cat">Ansikt</span>
+              <h3>Ansiktsbehandling</h3>
+              <div class="service-card__foot">
+                <span class="service-card__price">Fra kr 599</span>
+                <a href="#booking-cta" class="service-card__book">Book →</a>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECTION: Why Us — dark, stat-driven trust section -->
+    <section id="why-us" class="section-pad why-us">
+
+      <!-- SVG noise texture -->
+      <svg class="why-us__noise" aria-hidden="true" focusable="false">
+        <filter id="noise-dark">
+          <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+          <feColorMatrix type="saturate" values="0"/>
+          <feBlend in="SourceGraphic" mode="overlay" result="blend"/>
+          <feComposite in="blend" in2="SourceGraphic" operator="in"/>
+        </filter>
+        <rect width="100%" height="100%" filter="url(#noise-dark)" opacity="0.03"/>
+      </svg>
+
+      <div class="container">
+
+        <!-- Section header -->
+        <header class="section-header text-center fade-up">
+          <span class="label">Hvorfor Oss</span>
+          <span class="gold-line" style="margin: 16px auto;"></span>
+          <h2 class="why-us__headline">Mer enn et neglstudio</h2>
+          <p class="why-us__sub">Vi kombinerer presisjon, erfaring og ekte omsorg for deg.</p>
+        </header>
+
+        <!-- 4 stat blocks separated by vertical gold lines -->
+        <div class="why-us__grid">
+
+          <div class="why-us__stat fade-up" data-delay="1">
+            <svg class="why-us__icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M20 28v5M14 38h12" stroke="#C4A882" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M8 6h4v12a8 8 0 0016 0V6h4" stroke="#C4A882" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M8 6c0 4-2 8-4 10h4M32 6c0 4 2 8 4 10h-4" stroke="#C4A882" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="why-us__number" data-target="500" data-suffix="+">0</span>
+            <span class="why-us__label">Fornøyde kunder</span>
+          </div>
+
+          <div class="why-us__divider" aria-hidden="true"></div>
+
+          <div class="why-us__stat fade-up" data-delay="2">
+            <svg class="why-us__icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="5" y="8" width="30" height="26" rx="3" stroke="#C4A882" stroke-width="1.5"/>
+              <path d="M5 16h30" stroke="#C4A882" stroke-width="1.5"/>
+              <path d="M13 6v4M27 6v4" stroke="#C4A882" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="14" cy="24" r="1.5" fill="#C4A882"/>
+              <circle cx="20" cy="24" r="1.5" fill="#C4A882"/>
+              <circle cx="26" cy="24" r="1.5" fill="#C4A882"/>
+            </svg>
+            <span class="why-us__number" data-target="7" data-suffix=" dager">0</span>
+            <span class="why-us__label">Åpent hele uken, inkl. helg</span>
+          </div>
+
+          <div class="why-us__divider" aria-hidden="true"></div>
+
+          <div class="why-us__stat fade-up" data-delay="3">
+            <svg class="why-us__icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M20 5v4M20 31v4M5 20h4M31 20h4" stroke="#C4A882" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M10.1 10.1l2.83 2.83M27.07 27.07l2.83 2.83M10.1 29.9l2.83-2.83M27.07 12.93l2.83-2.83" stroke="#C4A882" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="20" cy="20" r="6" stroke="#C4A882" stroke-width="1.5"/>
+            </svg>
+            <span class="why-us__number" data-target="8" data-suffix=" år">0</span>
+            <span class="why-us__label">Erfaring i bransjen</span>
+          </div>
+
+          <div class="why-us__divider" aria-hidden="true"></div>
+
+          <div class="why-us__stat fade-up" data-delay="4">
+            <svg class="why-us__icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M20 4L6 10v10c0 8.284 5.857 16.016 14 18 8.143-1.984 14-9.716 14-18V10L20 4z" stroke="#C4A882" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M14 20l4 4 8-8" stroke="#C4A882" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="why-us__number" data-target="100" data-suffix="%">0</span>
+            <span class="why-us__label">Sertifiserte terapeuter</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: Galleri — masonry photo grid, editorial showpiece -->
+    <section id="galleri" class="section-pad">
+      <div class="container">
+
+        <!-- Section header -->
+        <header class="section-header text-center fade-up">
+          <span class="label">Galleri</span>
+          <span class="gold-line" style="margin: 16px auto;"></span>
+          <h2>Vårt arbeid</h2>
+          <p class="section-sub">Hvert sett er unikt — se hva vi kan skape for deg.</p>
+        </header>
+
+        <!-- CSS masonry grid (column layout) -->
+        <div class="gallery-grid" role="list">
+
+          <div class="gallery-tile" role="listitem" style="height:280px;background-image:url('https://images.pexels.com/photos/3997386/pexels-photo-3997386.jpeg?auto=compress&cs=tinysrgb&w=800');background-size:cover;background-position:center top;">
+            <div class="gallery-tile__overlay">
+              <span class="gallery-tile__label">French Manicure</span>
+              <span class="gallery-tile__cta">Se mer +</span>
+            </div>
+          </div>
+
+          <div class="gallery-tile gallery-tile--dark" role="listitem" style="height:340px;background-image:url('https://images.unsplash.com/photo-1607779097040-26e80aa78e66?w=800&q=80&auto=format&fit=crop');background-size:cover;background-position:center;">
+            <div class="gallery-tile__overlay">
+              <span class="gallery-tile__label">Chrome Finish</span>
+              <span class="gallery-tile__cta">Se mer +</span>
+            </div>
+          </div>
+
+          <div class="gallery-tile" role="listitem" style="height:300px;background-image:url('https://images.pexels.com/photos/3997389/pexels-photo-3997389.jpeg?auto=compress&cs=tinysrgb&w=800');background-size:cover;background-position:center;">
+            <div class="gallery-tile__overlay">
+              <span class="gallery-tile__label">Bridal Set</span>
+              <span class="gallery-tile__cta">Se mer +</span>
+            </div>
+          </div>
+
+          <div class="gallery-tile" role="listitem" style="height:260px;background-image:url('https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=800&q=80&auto=format&fit=crop');background-size:cover;background-position:center top;">
+            <div class="gallery-tile__overlay">
+              <span class="gallery-tile__label">Nail Art</span>
+              <span class="gallery-tile__cta">Se mer +</span>
+            </div>
+          </div>
+
+          <div class="gallery-tile gallery-tile--dark" role="listitem" style="height:360px;background-image:url('https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&q=80&auto=format&fit=crop');background-size:cover;background-position:center top;">
+            <div class="gallery-tile__overlay">
+              <span class="gallery-tile__label">Matte Black</span>
+              <span class="gallery-tile__cta">Se mer +</span>
+            </div>
+          </div>
+
+          <div class="gallery-tile" role="listitem" style="height:290px;background-image:url('https://images.pexels.com/photos/3997387/pexels-photo-3997387.jpeg?auto=compress&cs=tinysrgb&w=800');background-size:cover;background-position:center;">
+            <div class="gallery-tile__overlay">
+              <span class="gallery-tile__label">Gel Ombré</span>
+              <span class="gallery-tile__cta">Se mer +</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Instagram strip -->
+        <div class="gallery-instagram fade-up">
+          <p class="gallery-instagram__tagline">Følg oss for daglig inspirasjon</p>
+          <a href="https://instagram.com/lumiereoslo" class="gallery-instagram__handle" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" stroke="#C4A882" stroke-width="1.5"/>
+              <circle cx="12" cy="12" r="4" stroke="#C4A882" stroke-width="1.5"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="#C4A882"/>
+            </svg>
+            @lumiereoslo
+          </a>
+          <a href="https://instagram.com/lumiereoslo" class="btn-book" target="_blank" rel="noopener noreferrer">Besøk Instagram →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION: Testimonials — client reviews, blush background -->
+    <section id="testimonials" class="section-pad">
+      <div class="container">
+
+        <!-- Section header -->
+        <header class="section-header text-center fade-up">
+          <span class="label">Anmeldelser</span>
+          <span class="gold-line" style="margin: 16px auto;"></span>
+          <h2>Hva kundene sier</h2>
+        </header>
+
+        <!-- 3 cards — horizontal scroll on mobile -->
+        <div class="testimonials-row" role="list">
+
+          <!-- 1: Regular client, Anh, gel nails -->
+          <article class="testimonial-card fade-up" data-delay="1" role="listitem">
+            <div class="testimonial-card__stars" aria-label="5 av 5 stjerner">
+              <svg width="90" height="16" viewBox="0 0 90 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <text y="14" font-size="14" fill="#C4A882" font-family="serif">★★★★★</text>
+              </svg>
+            </div>
+            <span class="testimonial-card__quote-mark" aria-hidden="true">&ldquo;</span>
+            <blockquote class="testimonial-card__text">
+              Jeg er så fornøyd med resultatet! Anh tok seg tid til å forstå akkurat hva jeg ønsket, og neglene ble enda vakrere enn jeg hadde forestilt meg. Gelen sitter perfekt tre uker etter — kommer definitivt tilbake.
+            </blockquote>
+            <div class="testimonial-card__footer">
+              <span class="testimonial-card__separator" aria-hidden="true"></span>
+              <p class="testimonial-card__name">Sofie M.</p>
+              <p class="testimonial-card__service">Gele negler med nail art</p>
+            </div>
+          </article>
+
+          <!-- 2: First-timer, now regular, spa atmosphere -->
+          <article class="testimonial-card fade-up" data-delay="2" role="listitem">
+            <div class="testimonial-card__stars" aria-label="5 av 5 stjerner">
+              <svg width="90" height="16" viewBox="0 0 90 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <text y="14" font-size="14" fill="#C4A882" font-family="serif">★★★★★</text>
+              </svg>
+            </div>
+            <span class="testimonial-card__quote-mark" aria-hidden="true">&ldquo;</span>
+            <blockquote class="testimonial-card__text">
+              Første gang jeg var i en neglsalong, og jeg var ganske nervøs. Men fra jeg kom inn ble jeg tatt godt vare på. Atmosfæren er så rolig og fin — nesten som en spa-dag. Nå er jeg fast kunde og kan ikke tenke meg noe annet.
+            </blockquote>
+            <div class="testimonial-card__footer">
+              <span class="testimonial-card__separator" aria-hidden="true"></span>
+              <p class="testimonial-card__name">Ingrid L.</p>
+              <p class="testimonial-card__service">Klassisk manikyr</p>
+            </div>
+          </article>
+
+          <!-- 3: Bridal set, emotional experience -->
+          <article class="testimonial-card fade-up" data-delay="3" role="listitem">
+            <div class="testimonial-card__stars" aria-label="5 av 5 stjerner">
+              <svg width="90" height="16" viewBox="0 0 90 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <text y="14" font-size="14" fill="#C4A882" font-family="serif">★★★★★</text>
+              </svg>
+            </div>
+            <span class="testimonial-card__quote-mark" aria-hidden="true">&ldquo;</span>
+            <blockquote class="testimonial-card__text">
+              Bryllupsdagen min var perfekt, og neglene var en del av grunnen. Lumière Studio laget et brude-sett som passet akkurat til kjolen og buketten min. Jeg gråt nesten da jeg så resultatet — så vakkert og personlig.
+            </blockquote>
+            <div class="testimonial-card__footer">
+              <span class="testimonial-card__separator" aria-hidden="true"></span>
+              <p class="testimonial-card__name">Marte K.</p>
+              <p class="testimonial-card__service">Brude manikyr &amp; pedikyr</p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Mobile scroll indicator dots -->
+        <div class="testimonials-dots" role="tablist" aria-label="Naviger anmeldelser">
+          <button class="testimonials-dot is-active" role="tab" aria-label="Anmeldelse 1"></button>
+          <button class="testimonials-dot" role="tab" aria-label="Anmeldelse 2"></button>
+          <button class="testimonials-dot" role="tab" aria-label="Anmeldelse 3"></button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION: Priser — spa menu pricing, 3 columns -->
+    <section id="priser" class="section-pad">
+      <div class="container">
+
+        <!-- Section header -->
+        <header class="section-header text-center fade-up">
+          <span class="label">Prisliste</span>
+          <span class="gold-line" style="margin: 16px auto;"></span>
+          <h2>Priser</h2>
+          <p class="section-sub">Alle priser inkluderer materialer og etterbehandling. Kontakt oss for skreddersydde pakker.</p>
+        </header>
+
+        <!-- 3 spa menu columns -->
+        <div class="pricing-grid">
+
+          <!-- NEGLER -->
+          <div class="pricing-card fade-up" data-delay="1">
+            <div class="pricing-card__header">
+              <span class="label">Kategori</span>
+              <h3>Negler</h3>
+              <span class="pricing-card__rule" aria-hidden="true"></span>
+            </div>
+            <ul class="pricing-list" role="list">
+              <li class="pricing-item">
+                <span class="pricing-item__name">
+                  Gele negler (én farge)
+                  <span class="pricing-badge">Mest populær</span>
+                </span>
+                <span class="pricing-item__price">kr 449</span>
+              </li>
+              <li class="pricing-item">
+                <span class="pricing-item__name">Gele negler (french)</span>
+                <span class="pricing-item__price">kr 499</span>
+              </li>
+              <li class="pricing-item">
+                <span class="pricing-item__name">Akrylnegler (fullsett)</span>
+                <span class="pricing-item__price">kr 549</span>
+              </li>
+              <li class="pricing-item">
+                <span class="pricing-item__name">Nail art (per negl)</span>
+                <span class="pricing-item__price">fra kr 49</span>
+              </li>
+              <li class="pricing-item">
+                <span class="pricing-item__name">Fjerning av negler</span>
+                <span class="pricing-item__price">kr 199</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- VIPPER & BRYN -->
+          <div class="pricing-card fade-up" data-delay="2">
+            <div class="pricing-card__header">
+              <span class="label">Kategori</span>
+              <h3>Vipper &amp; Bryn</h3>
+              <span class="pricing-card__rule" aria-hidden="true"></span>
+            </div>
+            <ul class="pricing-list" role="list">
+              <li class="pricing-item">
+                <span class="pricing-item__name">Lash lift &amp; tint</span>
+                <span class="pricing-item__price">kr 749</span>
+              </li>
+              <li class="pricing-item">
+                <span class="pricing-item__name">Lash tint</span>
+                <span class="pricing-item__price">kr 249</span>
+              </li>
+              <li class="pricing-item">
+                <span class="pricing-item__name">Brow lamination</span>
+                <span class="pricing-item__price">kr 549</span>
+              </li>
+              <li class="pricing-item">
+                <span class="pricing-item__name">Brow form &amp; tint</span>
+                <span class="pricing-item__price">kr 349</span>
+              </li>
+              <li class="pricing-item">
+                <span class="pricing-item__name">Lash farge</span>
+                <span class="pricing-item__price">kr 199</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- ANSIKT & KROPP -->
+          <div class="pricing-card fade-up" data-delay="3">
+            <div class="pricing-card__header">
+              <span class="label">Kategori</span>
+              <h3>Ansikt &amp; Kropp</h3>
+              <span class="pricing-card__rule" aria-hidden="true"></span>
+            </div>
+            <ul class="pricing-list" role="list">
+              <li class="pricing-item">
+                <span class="pricing-item__name">Klassisk ansiktsbehandling</span>
+                <span class="pricing-item__price">kr 699</span>
+              </li>
+              <li class="pricing-item">
+                <span class="pricing-item__name">Dyprensende behandling</span>
+                <span class="pricing-item__price">kr 849</span>
+              </li>
+              <li class="pricing-item">
+                <span class="pricing-item__name">Microdermabrasion</span>
+                <span class="pricing-item__price">kr 950</span>
+              </li>
+              <li class="pricing-item">
+                <span class="pricing-item__name">Øyenbryn threading</span>
+                <span class="pricing-item__price">kr 199</span>
+              </li>
+              <li class="pricing-item">
+                <span class="pricing-item__name">Voksing (leppe/hake)</span>
+                <span class="pricing-item__price">kr 149</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Gavekort box -->
+        <div class="pricing-gift fade-up">
+          <svg class="pricing-gift__icon" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="4" y="18" width="32" height="18" rx="2" stroke="#C4A882" stroke-width="1.5"/>
+            <rect x="9" y="12" width="22" height="8" rx="2" stroke="#C4A882" stroke-width="1.5"/>
+            <path d="M20 12V36" stroke="#C4A882" stroke-width="1.5"/>
+            <path d="M20 12c0 0-2-6-6-6s-2 6 6 6z" stroke="#C4A882" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M20 12c0 0 2-6 6-6s2 6-6 6z" stroke="#C4A882" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+          <h3 class="pricing-gift__headline">Gi bort en opplevelse</h3>
+          <p class="pricing-gift__text">Gavekort er tilgjengelig fra kr 500 — det perfekte gaven til den du er glad i.</p>
+          <a href="#kontakt" class="btn-primary">Kjøp gavekort →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION: Booking CTA — calm confidence, warm gradient -->
+    <section id="booking-cta" class="booking-cta">
+
+      <!-- Repeating diamond SVG pattern overlay -->
+      <div class="booking-cta__pattern" aria-hidden="true">
+        <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="diamonds" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+              <polygon points="20,4 36,20 20,36 4,20" fill="none" stroke="#3A2E28" stroke-width="0.8"/>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#diamonds)" opacity="0.06"/>
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="booking-cta__inner fade-up">
+          <span class="label">Book Din Time</span>
+          <span class="gold-line" style="margin:16px auto;"></span>
+          <h2 class="booking-cta__headline">Klar for en forvandling?</h2>
+          <p class="booking-cta__sub">Book enkelt online — velg behandling, tidspunkt og terapeut. Ingen ventetid.</p>
+          <a href="#kontakt" class="btn-cta-dark">Book din time nå</a>
+          <div class="booking-cta__links">
+            <a href="tel:+4700000000" class="booking-cta__link">Eller ring: +47 XXX XX XXX</a>
+            <span class="booking-cta__dot" aria-hidden="true"></span>
+            <a href="mailto:post@lumiereoslo.no" class="booking-cta__link">Send e-post</a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- SECTION: Om Oss — personal, story-driven, founder warmth -->
+    <section id="om-oss" class="section-pad">
+      <div class="container">
+        <div class="about-inner">
+
+          <!-- Left: salon photography -->
+          <div class="about-image fade-up">
+            <div class="about-image__frame">
+              <img
+                src="https://images.pexels.com/photos/3997385/pexels-photo-3997385.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Neglekunstner i arbeid på Lumière Studio"
+                style="width:100%;height:100%;object-fit:cover;display:block;object-position:center 20%;">
+              <div class="about-image__caption">
+                <span>Lumière Studio &middot; Bogstadveien, Oslo</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Story text -->
+          <div class="about-text">
+            <span class="label fade-up">Om Oss</span>
+            <span class="gold-line fade-up"></span>
+            <h2 class="fade-up">Vår historie</h2>
+
+            <p class="fade-up">Lumière Studio ble grunnlagt i 2018 av en lidenskapelig negltekniker med ett enkelt mål: å gi Oslos kvinner en behandlingsopplevelse de aldri ville glemme. Vi startet smått på Majorstuen, med én stol og store drømmer — og vokste gjennom noe vi alltid har sett på som vår største styrke: fornøyde kunder som fortalte videre.</p>
+
+            <p class="fade-up">I dag bruker vi kun premium-merker som CND, OPI og BIAB — fordi det du setter på kroppen din fortjener det beste. Alle våre terapeuter er sertifiserte og oppdaterer seg jevnlig gjennom kurs og workshops i inn- og utland.</p>
+
+            <p class="fade-up">Men mer enn produkter og teknikk handler Lumière Studio om menneskene som kommer innom. Du skal føle deg sett, velkommen og ivaretatt — fra du åpner døren til du går ut med et bredere smil.</p>
+
+            <blockquote class="about-quote fade-up">
+              Vi tror at skjønnhet er en form for selvuttrykk — og vi er her for å hjelpe deg å finne din.
+            </blockquote>
+
+            <a href="#kontakt" class="btn-text fade-up">Møt teamet vårt <span aria-hidden="true">→</span></a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: Kontakt — info card + CSS map placeholder -->
+    <section id="kontakt" class="section-pad">
+      <div class="container">
+
+        <header class="section-header text-center fade-up">
+          <span class="label">Kontakt</span>
+          <span class="gold-line" style="margin:16px auto;"></span>
+          <h2>Finn oss</h2>
+        </header>
+
+        <div class="contact-inner">
+
+          <!-- Left: contact info card -->
+          <div class="contact-card fade-up">
+            <h3 class="contact-card__title">Ta kontakt</h3>
+            <p class="contact-card__sub">Vi ser frem til å høre fra deg.</p>
+            <span class="contact-card__rule" aria-hidden="true"></span>
+
+            <ul class="contact-info" role="list">
+              <li class="contact-info__item">
+                <svg class="contact-info__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="#C4A882" stroke-width="1.5"/>
+                  <circle cx="12" cy="9" r="2.5" stroke="#C4A882" stroke-width="1.5"/>
+                </svg>
+                <span>Bogstadveien 42, 0366 Oslo</span>
+              </li>
+              <li class="contact-info__item">
+                <svg class="contact-info__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" stroke="#C4A882" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <a href="tel:+4700000000">+47 XXX XX XXX</a>
+              </li>
+              <li class="contact-info__item">
+                <svg class="contact-info__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" stroke="#C4A882" stroke-width="1.5"/>
+                  <path d="M2 7l10 7 10-7" stroke="#C4A882" stroke-width="1.5"/>
+                </svg>
+                <a href="mailto:post@lumiereoslo.no">post@lumiereoslo.no</a>
+              </li>
+              <li class="contact-info__item">
+                <svg class="contact-info__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" stroke="#C4A882" stroke-width="1.5"/>
+                  <path d="M12 3c-2.5 3-4 5.5-4 9s1.5 6 4 9M12 3c2.5 3 4 5.5 4 9s-1.5 6-4 9M3 12h18" stroke="#C4A882" stroke-width="1.5"/>
+                </svg>
+                <a href="https://lumiereoslo.no">lumiereoslo.no</a>
+              </li>
+            </ul>
+
+            <span class="contact-card__rule" aria-hidden="true"></span>
+
+            <div class="contact-hours">
+              <h4 class="contact-hours__title">Åpningstider</h4>
+              <ul class="contact-hours__list" role="list">
+                <li><span>Man–Fre</span><span>10:00–19:00</span></li>
+                <li><span>Lørdag</span><span>10:00–18:00</span></li>
+                <li><span>Søndag</span><span>11:00–17:00</span></li>
+              </ul>
+              <p class="contact-hours__note">Bestill time for garanti om plass — walk-in etter tilgjengelighet.</p>
+            </div>
+          </div>
+
+          <!-- Right: CSS map placeholder -->
+          <div class="contact-map fade-up" data-delay="2" role="img" aria-label="Kartvisning — Bogstadveien 42, Oslo">
+            <div class="contact-map__grid" aria-hidden="true">
+              <div class="contact-map__road contact-map__road--h1"></div>
+              <div class="contact-map__road contact-map__road--h2"></div>
+              <div class="contact-map__road contact-map__road--h3"></div>
+              <div class="contact-map__road contact-map__road--v1"></div>
+              <div class="contact-map__road contact-map__road--v2"></div>
+            </div>
+            <div class="contact-map__pin-card">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#C4A882"/>
+                <circle cx="12" cy="9" r="2.5" fill="#fff"/>
+              </svg>
+              <p class="contact-map__pin-address">Bogstadveien 42</p>
+              <p class="contact-map__pin-sub">Majorstuen, Oslo</p>
+              <a href="https://maps.google.com/?q=Bogstadveien+42,Oslo" target="_blank" rel="noopener noreferrer" class="contact-map__pin-link">Åpne i Google Maps →</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer id="site-footer">
+
+    <!-- Warm grain noise overlay -->
+    <svg class="footer-noise" aria-hidden="true" focusable="false">
+      <filter id="footer-noise">
+        <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+        <feBlend in="SourceGraphic" mode="overlay" result="blend"/>
+        <feComposite in="blend" in2="SourceGraphic" operator="in"/>
+      </filter>
+      <rect width="100%" height="100%" filter="url(#footer-noise)" opacity="0.03"/>
+    </svg>
+
+    <div class="container">
+
+      <!-- 4-col main grid -->
+      <div class="footer-grid">
+
+        <!-- Col 1: Brand + tagline + social -->
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo" aria-label="Lumière Studio Oslo — til toppen">
+            <span class="footer-logo__name">Lumière</span>
+            <span class="footer-logo__sub">Studio Oslo</span>
+          </a>
+          <p class="footer-tagline">Din skjønnhet. Vår kunst.</p>
+          <div class="footer-social" role="list">
+            <a href="https://instagram.com/lumiereoslo" class="footer-social__link" target="_blank" rel="noopener noreferrer" aria-label="Lumière Studio på Instagram" role="listitem">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+              </svg>
+            </a>
+            <a href="https://facebook.com/lumierestudiooslo" class="footer-social__link" target="_blank" rel="noopener noreferrer" aria-label="Lumière Studio på Facebook" role="listitem">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="4" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M13 8h-1.5A1.5 1.5 0 0010 9.5V11H8.5v2.5H10V19h2.5v-5.5H14L14.5 11H12.5V9.5c0-.3.2-.5.5-.5H14V8z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="https://tiktok.com/@lumiereoslo" class="footer-social__link" target="_blank" rel="noopener noreferrer" aria-label="Lumière Studio på TikTok" role="listitem">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M9 12a4 4 0 104 4V4a5 5 0 005 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <nav class="footer-nav" aria-label="Footernavigasjon">
+          <span class="label footer-nav__label">Navigasjon</span>
+          <ul role="list">
+            <li><a href="#hero">Hjem</a></li>
+            <li><a href="#tjenester">Tjenester</a></li>
+            <li><a href="#galleri">Galleri</a></li>
+            <li><a href="#priser">Priser</a></li>
+            <li><a href="#om-oss">Om Oss</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+        </nav>
+
+        <!-- Col 3: Behandlinger -->
+        <nav class="footer-nav" aria-label="Behandlinger">
+          <span class="label footer-nav__label">Behandlinger</span>
+          <ul role="list">
+            <li><a href="#tjenester">Gele negler</a></li>
+            <li><a href="#tjenester">Akrylnegler</a></li>
+            <li><a href="#tjenester">Nail art</a></li>
+            <li><a href="#tjenester">Manikyr</a></li>
+            <li><a href="#tjenester">Vipper &amp; Bryn</a></li>
+            <li><a href="#tjenester">Ansiktsbehandling</a></li>
+          </ul>
+        </nav>
+
+        <!-- Col 4: Contact details -->
+        <div class="footer-contact">
+          <span class="label footer-nav__label">Kontakt</span>
+          <ul role="list">
+            <li>
+              <span class="footer-contact__dot" aria-hidden="true"></span>
+              Bogstadveien 42, 0366 Oslo
+            </li>
+            <li>
+              <span class="footer-contact__dot" aria-hidden="true"></span>
+              <a href="tel:+4700000000">+47 XXX XX XXX</a>
+            </li>
+            <li>
+              <span class="footer-contact__dot" aria-hidden="true"></span>
+              <a href="mailto:post@lumiereoslo.no">post@lumiereoslo.no</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Divider -->
+      <div class="footer-divider" aria-hidden="true"></div>
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <p class="footer-bottom__copy">© 2025 Lumière Studio Oslo. Alle rettigheter reservert.</p>
+        <p class="footer-bottom__made">Laget med ♥ i Oslo</p>
+        <div class="footer-bottom__legal">
+          <a href="#">Personvern</a>
+          <span aria-hidden="true">·</span>
+          <a href="#">Vilkår</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Lenis smooth scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <!-- Main JS (deferred) -->
+  <script src="main.js" defer></script>
+
+</body>
+</html>
